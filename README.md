@@ -11,13 +11,12 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-11-27**: 3 new, full digest in [`digests/2026/2026-11-27.md`](digests/2026/2026-11-27.md)
+**2026-12-01**: 2 new, full digest in [`digests/2026/2026-12-01.md`](digests/2026/2026-12-01.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-136716 | Drupal Core | 1.2% (p68) |
-| CVE-2026-120705 | OSGeo GeoServer | n/a |
-| CVE-2026-129243 | OSGeo GeoServer | n/a |
+| CVE-2026-61500 | Rejetto HTTP File Server (HFS) | 2.3% (p84) |
+| CVE-2026-125160 | TYPO3 TYPO3 CMS | 0.5% (p38) |
 <!-- latest:end -->
 
 ## How it works
