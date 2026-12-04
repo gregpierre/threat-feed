@@ -11,12 +11,14 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-01**: 2 new, full digest in [`digests/2026/2026-12-01.md`](digests/2026/2026-12-01.md)
+**2026-12-04**: 4 new, full digest in [`digests/2026/2026-12-04.md`](digests/2026/2026-12-04.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-61500 | Rejetto HTTP File Server (HFS) | 2.3% (p84) |
-| CVE-2026-125160 | TYPO3 TYPO3 CMS | 0.5% (p38) |
+| CVE-2026-87887 | Acronis Acronis Backup | 1.8% (p80) |
+| CVE-2026-139934 | Microsoft Azure API Management (APIM) | 1.5% (p75) |
+| CVE-2026-80325 | Ping Identity PingIDM | 0.7% (p54) |
+| CVE-2026-80326 | Ping Identity PingIDM | 0.6% (p50) |
 <!-- latest:end -->
 
 ## How it works
