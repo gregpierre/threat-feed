@@ -11,14 +11,11 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-04**: 4 new, full digest in [`digests/2026/2026-12-04.md`](digests/2026/2026-12-04.md)
+**2026-12-08**: 1 new, full digest in [`digests/2026/2026-12-08.md`](digests/2026/2026-12-08.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-87887 | Acronis Acronis Backup | 1.8% (p80) |
-| CVE-2026-139934 | Microsoft Azure API Management (APIM) | 1.5% (p75) |
-| CVE-2026-80325 | Ping Identity PingIDM | 0.7% (p54) |
-| CVE-2026-80326 | Ping Identity PingIDM | 0.6% (p50) |
+| CVE-2026-145693 | Microsoft Exchange Server | n/a |
 <!-- latest:end -->
 
 ## How it works
