@@ -11,11 +11,16 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-08**: 1 new, full digest in [`digests/2026/2026-12-08.md`](digests/2026/2026-12-08.md)
+**2026-12-10**: 6 new, full digest in [`digests/2026/2026-12-10.md`](digests/2026/2026-12-10.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-145693 | Microsoft Exchange Server | n/a |
+| CVE-2026-142748 | Microsoft .NET Framework | 9.2% (p96) |
+| CVE-2026-23871 | Meta Platforms WhatsApp | 0.5% (p43) |
+| CVE-2026-52910 | Linux Kernel | 0.2% (p5) |
+| CVE-2026-131530 | Cisco Secure Email Gateway | n/a |
+| CVE-2026-144435 | F5 AI Guardrails and Red Team | n/a |
+| CVE-2026-145717 | F5 BIG-IP APM | n/a |
 <!-- latest:end -->
 
 ## How it works
