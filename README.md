@@ -11,14 +11,11 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-11**: 4 new, full digest in [`digests/2026/2026-12-11.md`](digests/2026/2026-12-11.md)
+**2026-12-12**: 1 new, full digest in [`digests/2026/2026-12-12.md`](digests/2026/2026-12-12.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-136858 | JetBrains TeamCity | 1.7% (p78) |
-| CVE-2026-147577 | Fortinet FortiAnalyzer and FortiManager | 1.0% (p64) |
-| CVE-2026-0342 | Palo Alto Networks PAN-OS | 0.4% (p39) |
-| CVE-2026-105519 | Microsoft Windows | n/a |
+| CVE-2026-140097 | Vite Vite | 2.3% (p84) |
 <!-- latest:end -->
 
 ## How it works
