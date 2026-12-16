@@ -11,11 +11,12 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-12**: 1 new, full digest in [`digests/2026/2026-12-12.md`](digests/2026/2026-12-12.md)
+**2026-12-16**: 2 new, full digest in [`digests/2026/2026-12-16.md`](digests/2026/2026-12-16.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-140097 | Vite Vite | 2.3% (p84) |
+| CVE-2026-123903 | Broadcom VMware vCenter Server | 20.7% (p98) |
+| CVE-2026-142119 | ONLYOFFICE Workspace | 5.9% (p94) |
 <!-- latest:end -->
 
 ## How it works
