@@ -11,13 +11,20 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-18**: 3 new, full digest in [`digests/2026/2026-12-18.md`](digests/2026/2026-12-18.md)
+**2026-12-19**: 10 new, full digest in [`digests/2026/2026-12-19.md`](digests/2026/2026-12-19.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-151754 | Barracuda Networks Email Security Gateway (ESG) | 2.3% (p84) |
-| CVE-2026-133146 | Ping Identity PingAM | 0.9% (p60) |
-| CVE-2026-154269 | Drupal Core | 0.6% (p51) |
+| CVE-2026-152079 | Acronis Acronis Backup | 3.5% (p90) |
+| CVE-2026-146859 | Mitel MiCollab | 3.4% (p89) |
+| CVE-2026-155112 | Mitel MiCollab | 3.2% (p89) |
+| CVE-2026-146888 | Mitel MiCollab | 3.1% (p88) |
+| CVE-2026-146868 | Mitel MiCollab and MiVoice | 2.1% (p83) |
+| CVE-2026-146857 | Mitel MiCollab | 1.6% (p78) |
+| CVE-2026-155111 | Mitel MiCollab | 1.6% (p78) |
+| CVE-2026-146879 | Mitel MiCollab | 1.6% (p77) |
+| CVE-2026-152070 | Acronis Acronis Backup | 0.8% (p58) |
+| CVE-2026-155117 | Mitel MiCollab | 0.6% (p50) |
 <!-- latest:end -->
 
 ## How it works
