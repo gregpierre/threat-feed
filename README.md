@@ -11,12 +11,14 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-22**: 2 new, full digest in [`digests/2026/2026-12-22.md`](digests/2026/2026-12-22.md)
+**2026-12-23**: 4 new, full digest in [`digests/2026/2026-12-23.md`](digests/2026/2026-12-23.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-138442 | ServiceNow ServiceNow AI Platform | 1.6% (p77) |
-| CVE-2026-145459 | Apple iOS and iPadOS | 0.4% (p31) |
+| CVE-2026-125615 | Six Apart Movable Type | 26.4% (p98) |
+| CVE-2026-156441 | Quantum CatDV | 0.8% (p59) |
+| CVE-2026-144980 | Six Apart Movable Type | 0.8% (p57) |
+| CVE-2026-156442 | Quantum CatDV | 0.5% (p41) |
 <!-- latest:end -->
 
 ## How it works
