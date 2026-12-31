@@ -11,18 +11,11 @@ updates the table below. Days with nothing new produce no commit.
 ## Latest
 
 <!-- latest:start -->
-**2026-12-30**: 8 new, full digest in [`digests/2026/2026-12-30.md`](digests/2026/2026-12-30.md)
+**2026-12-31**: 1 new, full digest in [`digests/2026/2026-12-31.md`](digests/2026/2026-12-31.md)
 
 | CVE | Vendor / product | EPSS |
 |---|---|---|
-| CVE-2026-160619 | PaperCut MF | 1.5% (p76) |
-| CVE-2026-149566 | Broadcom VMware vCenter | 1.3% (p71) |
-| CVE-2026-107101 | Trellix Trellix HX Console | 0.8% (p59) |
-| CVE-2026-107105 | Trellix Trellix HX Console | 0.8% (p58) |
-| CVE-2026-94182 | PaperCut PaperCut NG/MF | 0.8% (p57) |
-| CVE-2026-13403 | Trellix Trellix HX Console | 0.7% (p54) |
-| CVE-2026-160618 | PaperCut NG/MF | 0.6% (p51) |
-| CVE-2026-160616 | PaperCut PaperCut NG/MF | 0.5% (p47) |
+| CVE-2026-160777 | Halo Service Solutions HaloPSA | 1.4% (p75) |
 <!-- latest:end -->
 
 ## How it works
